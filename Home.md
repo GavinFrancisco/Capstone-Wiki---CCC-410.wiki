@@ -4,24 +4,24 @@
 
 # Capstone topics
 
-## Idea 1:
+## Idea 1: Raising awareness about how bad USBs and public cables can contain malware and what it can do
 
-### Problem Statement
+### Problem Statement:
 
-### Proposed Solution
+### Proposed Solution:
 
-### Scope
+### Scope:
 
-### References
+### References:
 
 ***
 
-## Idea 2:
+## Idea 2: How easy it is to make everyday tools malicious 
 
-### Problem Statement
+### Problem Statement:
 
-### Proposed Solution
+### Proposed Solution:
 
-### Scope
+### Scope:
 
-### References
+### References:
