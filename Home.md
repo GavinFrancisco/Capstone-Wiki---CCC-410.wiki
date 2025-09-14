@@ -9,11 +9,3 @@
 ***
 
 ## [[Idea 2: How easy it is to make everyday tools malicious]]
-
-### Problem Statement:
-
-### Proposed Solution:
-
-### Scope:
-
-### References:
