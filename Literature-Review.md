@@ -1,4 +1,4 @@
-## Review of Prior Works on How Bad USBs and Public Cables Can Contain Malware / Perform Malicious Actions, and What They Can and How They Do It:
+## Review of Prior Works on How Bad USBs and Public Cables Can Contain Malware / Perform Malicious Actions, and What They Can and How They Do It
 
 Although we aren’t the first people to bring awareness to non-digital cyber threats, that doesn’t mean our work is useless. People may get some basic level training such as not plugging in basic USB devices, however, many may not fully understand the effects that it can bring. That doesn’t mean one can’t do their own research, as there are plenty of articles talking about what they can do, not to mention the tutorials on how to make them. What we really want to accomplish is to get more information into the training guides, as most of these attacks rely on people’s curiosity getting the better of them. Telling someone to not do something will often cause curiosity on what could happen, but showing someone what can happen often kills the curiosity before it starts. 
  
