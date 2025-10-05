@@ -16,7 +16,12 @@ Creating our own malicious cables/USBs
 
 ## Post test findings
 
+Talk about what the attacks did, in both views of the victim and the attackers. 
 
+Talk about how easy/hard it was to make the malicious cables/USBs 
+
+Talk about how easy/hard it was to make the malware
 
 ## Creating awareness
 
+Create awareness posters, talk about how hard it is to tell it apart, and what different types of malware can cause. 
