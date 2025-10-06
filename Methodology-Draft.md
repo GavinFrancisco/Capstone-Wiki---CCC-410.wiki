@@ -10,6 +10,8 @@ Research and understanding malware
 
 Talk about what types of attacks, how they work, and why they work. (protocols, detailed talk)
 
+Add a background
+
 ## Experiments
 
 What types of malware we use. Most likely keyloggers/spyware, keystroke injection, worms, Trojan, 
