@@ -8,6 +8,8 @@ For our set up, we'll use two old laptops and two virtual machines (Windows 10/1
 
 Research and understanding malware
 
+Talk about what types of attacks, how they work, and why they work. (protocols, detailed talk)
+
 ## Experiments
 
 What types of malware we use. Most likely keyloggers/spyware, keystroke injection, worms, Trojan, 
