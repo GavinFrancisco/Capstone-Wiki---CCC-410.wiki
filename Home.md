@@ -14,6 +14,12 @@
 
 ## [[Methodology Draft]]
 
+***
+
+## [[Progress reports]]
+
+***
+
 # Literature Review of our Capstone
 
 ## [[Literature Review]]
