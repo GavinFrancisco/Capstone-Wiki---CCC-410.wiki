@@ -10,3 +10,8 @@
 - Debating on what forms of attacks (trojan, worms, hot port, etc)
 - Trying to better define our scope
 - Still need to reach out (Gavin's task)
+
+# Progress 10/26/2025
+
+- Ryan gave us more hot plug attack tools
+- Worked on created Duckie Scripts for attacking ChromeOS
