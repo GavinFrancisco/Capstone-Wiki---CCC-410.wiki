@@ -23,3 +23,8 @@
 # Literature Review of our Capstone
 
 ## [[Literature Review]]
+
+# Useful links
+
+- https://payloadstudio.hak5.org/community/
+- https://docs.hak5.org/hak5-usb-rubber-ducky/usb-rubber-ducky-by-hak5/
