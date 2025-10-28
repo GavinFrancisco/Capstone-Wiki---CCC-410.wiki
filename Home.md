@@ -1,4 +1,4 @@
-# Welcome to our Capstone-440 Wiki!
+# Welcome to our Capstone Wiki!
 
 ### Contributors: Harry L, Kerry A, Gavin F
 
