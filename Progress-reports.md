@@ -15,3 +15,8 @@
 
 - Ryan gave us more hot plug attack tools
 - Worked on created Duckie Scripts for attacking ChromeOS
+
+# Progress 11/2/2025
+
+- Continued research into ChromeOS and Hot-Port attacks
+- Started creation/understanding of LimeWare
