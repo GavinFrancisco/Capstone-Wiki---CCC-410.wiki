@@ -1,18 +1,14 @@
 # Welcome to our Capstone Wiki!
 
-### Contributors: Harry L, Kerry A, Gavin F
+Contributors: Harry L, Kerry A, Gavin F
 
-# Capstone topics/ideas
-
-1. [[Idea 1: Raising awareness about how bad USBs and public cables can contain malware and what it can do]]
-
-2. [[Idea 2: How easy it is to make everyday tools malicious]]
-
-|-----------------------|
+| **Capstone topics/Ideas/Drafts/Reports** |
+| --- |
+| [[Idea 1: Raising awareness about how bad USBs and public cables can contain malware and what it can do]] | 
+| [[Idea 2: How easy it is to make everyday tools malicious]] | 
 | [[Methodology Draft]] |
 | [[Progress reports]]  |
 | [[Literature Review]] |
-|-----------------------|
 
 # Useful links
 
