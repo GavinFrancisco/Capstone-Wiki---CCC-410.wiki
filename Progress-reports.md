@@ -11,7 +11,7 @@
 | - Communicated with the team and Furkan to help better define our scope |
 |---------------------------------------------------------------------------------------------------------------------------------------|
 | _Progress 10/26/2025_ | 
-| - Ryan gave us more hot plug attack tools | 
+| - Recieved more tools to test hot plug attacks like OMG cable and Bash Bunny |
 | - Worked on created Duckie Scripts for attacking ChromeOS |
 |---------------------------------------------------------------------------------------------------------------------------------------|
 | _Progress 11/2/2025_ |
