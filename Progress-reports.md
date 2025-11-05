@@ -2,7 +2,7 @@
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | _Progress 10/12/25_ |
 | - Researched topics on duckie script, limewire, and the spread of malware within a network | 
-| - Ensured our physical devices for testing are ready for up coming tests (factory reset, ensure machines are still working properly) |
+| - Ensured our physical devices for testing are ready for up coming tests |
 | - Started creation process of virtual environment (Windows 10/11 and Rockie Linux) | 
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | _Progress 10/19/25_ |
