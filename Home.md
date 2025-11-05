@@ -1,4 +1,4 @@
-# <center>Welcome to our Capstone Wiki!</center>
+# Welcome to our Capstone Wiki!
 
 ### Contributors: Harry L, Kerry A, Gavin F
 
