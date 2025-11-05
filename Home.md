@@ -8,17 +8,11 @@
 
 2. [[Idea 2: How easy it is to make everyday tools malicious]]
 
-## [[Methodology Draft]]
-
-***
-
-## [[Progress reports]]
-
-***
-
-# Literature Review of our Capstone
-
-## [[Literature Review]]
+|-----------------------|
+| [[Methodology Draft]] |
+| [[Progress reports]]  |
+| [[Literature Review]] |
+|-----------------------|
 
 # Useful links
 
