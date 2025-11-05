@@ -2,15 +2,11 @@
 
 ### Contributors: Harry L, Kerry A, Gavin F
 
-# Capstone topics
+# Capstone topics/ideas
 
-## [[Idea 1: Raising awareness about how bad USBs and public cables can contain malware and what it can do]]
+1. [[Idea 1: Raising awareness about how bad USBs and public cables can contain malware and what it can do]]
 
-***
-
-## [[Idea 2: How easy it is to make everyday tools malicious]]
-
-***
+2. [[Idea 2: How easy it is to make everyday tools malicious]]
 
 ## [[Methodology Draft]]
 
