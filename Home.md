@@ -15,4 +15,4 @@ Contributors: Harry L, Kerry A, Gavin F
 - https://payloadstudio.hak5.org/community/
 - https://docs.hak5.org/hak5-usb-rubber-ducky/usb-rubber-ducky-by-hak5/
 
-~ Being worked on - Gavin
+~ Working on making the github wiki nicer looking - Gavin
