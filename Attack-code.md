@@ -1,9 +1,11 @@
 # Attack code page
 <details>
 
-<summary>Opening powerhshell and going to our Wiki</summary>
+<summary>Opening powerhshell and getting a web request</summary>
 
-Created 12/3/25
+Created 12/3/25. 
+
+**Summary**: Works by opening powershell and then getting a web request. Doesn't fully work due to needing premissions for the request, could be used to pull down malware or other services from our wiki.
 ```
 REM Example Modifier Key Combo Keystroke Injection for Windows
 ATTACKMODE HID STORAGE
