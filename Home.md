@@ -16,6 +16,7 @@ Contributors: Harry L, Kerry A, Gavin F
 | [[Progress reports]]  |
 | [[Literature Review]] |
 | [[Attack code]] |
+| [[Goals for the semester]] |
 
 # Useful links
 
