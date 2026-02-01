@@ -8,6 +8,7 @@
 
 ### Types of malware
 - Spyware
+- Bookmark attacks (spamming bookmarking tabs)
 - Eating computer processes (RAM, CPU, etc)
 - permanently keeping capslock on
 - Hydra programs
