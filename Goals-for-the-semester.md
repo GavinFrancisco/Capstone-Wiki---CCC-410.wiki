@@ -8,6 +8,8 @@
 
 ### Types of malware
 - Spyware
+- Eating computer processes (RAM, CPU, etc)
+- permanently keeping capslock on
 - Hydra programs
 - Download URLs and install programs
 - Opening and sending emails
