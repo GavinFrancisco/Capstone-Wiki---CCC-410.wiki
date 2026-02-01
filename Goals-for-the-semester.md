@@ -7,7 +7,6 @@
 - Hydra programs
 - Download URLs and install programs
 - Opening and sending emails
-- 
 
 ### Pulling and running our malware
 - We'll use the duckie to either run attacks or pull down scripts from our github 
