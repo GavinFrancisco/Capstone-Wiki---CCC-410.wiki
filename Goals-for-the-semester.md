@@ -13,4 +13,5 @@
 - We'll use the duckie to either run attacks or pull down scripts from our github 
 
 ## Creating safety guides to prevent attacks
-
+- Malicious and ominous posters 
+- Showing effects of what it could do on a system / network
