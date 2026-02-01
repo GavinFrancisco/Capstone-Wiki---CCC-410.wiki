@@ -1,12 +1,16 @@
 # Goals for the semester
 
-# Creating advanced attacks
+## Creating advanced attacks
 
-## Types of malware
+### Types of malware
+- Spyware
+- Hydra programs
+- Download URLs and install programs
+- Opening and sending emails
 - 
 
-## Pulling and running our malware
+### Pulling and running our malware
 - We'll use the duckie to either run attacks or pull down scripts from our github 
 
-# Creating safety guides to prevent attacks
+## Creating safety guides to prevent attacks
 
