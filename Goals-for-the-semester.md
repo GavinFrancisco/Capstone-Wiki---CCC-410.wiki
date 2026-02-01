@@ -7,6 +7,7 @@
 - Hydra programs
 - Download URLs and install programs
 - Opening and sending emails
+- Lock account and spam password attempts to lock account 
 
 ### Pulling and running our malware
 - We'll use the duckie to either run attacks or pull down scripts from our github 
