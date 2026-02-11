@@ -33,7 +33,6 @@ ENTER
 **Summary**: This works by opening notepad, saying enjoy this screenshot before taking a snapshot of the current desktop. Then closes notepad.
 
 ```
-REM taking a screenshot
 DELAY 3000
 WINDOWS r
 DELAY 1000
@@ -49,4 +48,28 @@ DELAY 1000
 ALT F4
 ```
 
+</details>
+
+<details>
+
+<summary>Bookmarking a tab</summary>
+
+**Summary**: This script works by opening firefox and entering the URL to a youtube video. Then creates a bookmark of the youtube video called bookmark
+
+```
+DELAY 3000
+WINDOWS r
+DELAY 1000
+STRING firefox
+DELAY 100
+ENTER
+DELAY 100
+STRING https://www.youtube.com/watch?v=Aq5WXmQQooo&list=RDAq5WXmQQooo&start_radio=1
+DELAY 100
+CTRL d
+DELAY 100
+STRING homework
+DELAY 100
+ENTER
+```
 </details>
