@@ -12,7 +12,6 @@ Contributors: Harry L, Kerry A, Gavin F
 | [[Idea 1: Raising awareness about how bad USBs and public cables can contain malware and what it can do]] | 
 | [[Idea 2: How easy it is to make everyday tools malicious]] | 
 | [[Methodology Draft]] / [[Methodology ]] |
-| [[Progress reports]]  
 | [[Literature Review]] |
 | [[Attack code]] |
 | [[Goals for the semester]] |
