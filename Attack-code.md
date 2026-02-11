@@ -3,7 +3,7 @@
 
 <summary>Opening powerhshell and getting a web request</summary>
 
-Created 12/3/25. 
+Created 12/3/25
 
 **Summary**: Works by opening powershell and then getting a web request. Doesn't fully work due to needing permissions for the request, could be used to pull down malware or other services from our wiki.
 
@@ -30,6 +30,8 @@ ENTER
 
 <summary>Taking a screenshot</summary>
 
+Created 1/28/26
+
 **Summary**: This works by opening notepad, saying enjoy this screenshot before taking a snapshot of the current desktop. Then closes notepad.
 
 ```
@@ -53,6 +55,8 @@ ALT F4
 <details>
 
 <summary>Bookmarking a tab</summary>
+
+Created 2/11/26
 
 **Summary**: This script works by opening firefox and entering the URL to a youtube video. Then creates a bookmark of the youtube video called bookmark
 
